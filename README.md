@@ -37,7 +37,7 @@ Python 3.13.18 and scikit-learn 1.6.1 in the Google Colab environment; other lib
 
 ## License and citation
 
-Code: [TO FILL: e.g., MIT]. Data: [TO FILL: e.g., CC BY 4.0]. Citation: [TO FILL after publication].
+License: code under the MIT License (see LICENSE); data, evidence and results under CC BY 4.0 (see DATA_LICENSE.md). Citation: to be added after publication.
 
 ## Notes
 
