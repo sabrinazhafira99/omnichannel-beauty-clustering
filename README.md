@@ -1,4 +1,4 @@
-# Omnichannel characteristics of Indonesian local beauty brands: K-Means and Gower-based K-Medoids clustering
+# Exploratory Mapping of Website–Shopee Omnichannel Characteristics of Indonesian Local Beauty Brands Using K-Means and Gower-Based K-Medoids Clustering
 
 Data and code supporting the manuscript *Exploratory Mapping of Website–Shopee Omnichannel Characteristics of Indonesian Local Beauty Brands Using K-Means and Gower-Based K-Medoids Clustering* (Adrellia and Mayatopani).
 
